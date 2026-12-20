@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tif
+*.tif.aux.xml
+.ipynb_checkpoints/
+.vscode/

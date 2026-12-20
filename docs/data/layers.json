@@ -1,0 +1,131 @@
+{
+  "years": [
+    "1985",
+    "2021"
+  ],
+  "corners": [
+    [
+      -77.1303313665144,
+      36.00877009946696
+    ],
+    [
+      -75.70474192806292,
+      36.00877009946696
+    ],
+    [
+      -75.70474192806292,
+      35.26720277586597
+    ],
+    [
+      -77.1303313665144,
+      35.26720277586597
+    ]
+  ],
+  "bbox": [
+    -77.1303313665144,
+    35.26720277586597,
+    -75.70474192806292,
+    36.00877009946696
+  ],
+  "images": {
+    "1985": "data/lc1985.png",
+    "2021": "data/lc2021.png",
+    "change": "data/change.png",
+    "1985_merged": "data/lc1985_merged.png",
+    "2021_merged": "data/lc2021_merged.png",
+    "marsh_forest": "data/marsh_forest.png"
+  },
+  "classes": [
+    {
+      "code": 0,
+      "name": "Marsh",
+      "color": "#6495ED"
+    },
+    {
+      "code": 1,
+      "name": "Shrub",
+      "color": "#32CD32"
+    },
+    {
+      "code": 2,
+      "name": "Ghost Forest",
+      "color": "#8B0000"
+    },
+    {
+      "code": 3,
+      "name": "Forest",
+      "color": "#006400"
+    },
+    {
+      "code": 4,
+      "name": "Cultivated",
+      "color": "#DAA520"
+    },
+    {
+      "code": 5,
+      "name": "Water",
+      "color": "#00008B"
+    }
+  ],
+  "change_classes": [
+    {
+      "code": 1,
+      "name": "Forest \u2192 Ghost Forest",
+      "color": "#8B0000"
+    },
+    {
+      "code": 2,
+      "name": "Forest \u2192 Marsh",
+      "color": "#6495ED"
+    },
+    {
+      "code": 3,
+      "name": "Forest \u2192 Shrub",
+      "color": "#32CD32"
+    },
+    {
+      "code": 4,
+      "name": "Forest \u2192 Water",
+      "color": "#00008B"
+    },
+    {
+      "code": 5,
+      "name": "Forest \u2192 Cultivated",
+      "color": "#DAA520"
+    }
+  ],
+  "merged_classes": [
+    {
+      "code": 0,
+      "name": "Marsh",
+      "color": "#6495ED"
+    },
+    {
+      "code": 3,
+      "name": "Forest (incl. ghost forest, shrub)",
+      "color": "#006400"
+    },
+    {
+      "code": 4,
+      "name": "Cultivated",
+      "color": "#DAA520"
+    },
+    {
+      "code": 5,
+      "name": "Water",
+      "color": "#00008B"
+    }
+  ],
+  "marsh_forest_classes": [
+    {
+      "code": 1,
+      "name": "Forest\u2013marsh loss (forest \u2192 marsh)",
+      "color": "#ff7f0e"
+    },
+    {
+      "code": 2,
+      "name": "Marsh\u2013forest gain (marsh \u2192 forest)",
+      "color": "#1f77b4"
+    }
+  ]
+}

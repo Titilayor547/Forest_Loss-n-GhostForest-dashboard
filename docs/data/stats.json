@@ -1,0 +1,107 @@
+{
+  "years": [
+    "1985",
+    "2021"
+  ],
+  "pixel_area_ha": 0.09,
+  "classes": [
+    "Marsh",
+    "Shrub",
+    "Ghost Forest",
+    "Forest",
+    "Cultivated",
+    "Water"
+  ],
+  "area_ha": {
+    "1985": {
+      "Marsh": 26228.2,
+      "Shrub": 14937.3,
+      "Ghost Forest": 574.1,
+      "Forest": 304729.5,
+      "Cultivated": 163023.8,
+      "Water": 115330.6
+    },
+    "2021": {
+      "Marsh": 34166.6,
+      "Shrub": 28015.9,
+      "Ghost Forest": 12021.6,
+      "Forest": 273465.4,
+      "Cultivated": 156087.1,
+      "Water": 121066.8
+    }
+  },
+  "transition_ha": {
+    "from_rows_to_cols": [
+      "Marsh",
+      "Shrub",
+      "Ghost Forest",
+      "Forest",
+      "Cultivated",
+      "Water"
+    ],
+    "matrix": [
+      [
+        18357.9,
+        963.6,
+        194.8,
+        2243.2,
+        1733.4,
+        2735.3
+      ],
+      [
+        3762.3,
+        5902.3,
+        319.9,
+        4382.6,
+        361.1,
+        209.2
+      ],
+      [
+        58.0,
+        271.5,
+        29.2,
+        214.5,
+        1.0,
+        0.0
+      ],
+      [
+        7074.7,
+        17429.0,
+        10282.1,
+        244194.7,
+        22481.5,
+        3267.5
+      ],
+      [
+        4104.5,
+        3444.7,
+        1195.6,
+        22262.7,
+        131469.2,
+        547.0
+      ],
+      [
+        809.2,
+        4.9,
+        0.0,
+        167.8,
+        40.9,
+        114307.7
+      ]
+    ]
+  },
+  "forest": {
+    "area_y1_ha": 304729.5,
+    "area_y2_ha": 273465.4,
+    "lost_ha": 60534.8,
+    "lost_pct_of_y1": 19.9,
+    "to_marsh_shrub_ghost_ha": 34785.8
+  },
+  "note": "Areas count only pixels valid in both years. Computed by prepare_layers.py.",
+  "marsh_forest": {
+    "forest_to_marsh_ha": 10894.9,
+    "marsh_to_forest_ha": 3401.5,
+    "net_marsh_gain_ha": 7493.4,
+    "note": "Forest here = forest + ghost forest + shrub."
+  }
+}
