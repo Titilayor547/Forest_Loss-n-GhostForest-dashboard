@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- background -->
+  <rect width="64" height="64" rx="14" fill="#0f5132"/>
+  <!-- living pine -->
+  <path d="M24 8 L36 26 H30 L39 39 H32 L40 50 H8 L16 39 H9 L18 26 H12 Z" fill="#7bd389"/>
+  <rect x="22" y="48" width="4" height="6" fill="#7bd389"/>
+  <!-- ghost forest snag (dead tree) -->
+  <path d="M47 54 V20 M47 30 L55 23 M47 38 L40 32" stroke="#e8e4da" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <!-- marsh water -->
+  <path d="M4 52 Q12 48 20 52 T36 52 T52 52 T68 52 V64 H-4 V52 Z" fill="#6495ED"/>
+</svg>
